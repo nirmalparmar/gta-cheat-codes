@@ -1,0 +1,1180 @@
+{
+ "version": 1,
+ "updated": "2026-11-26",
+ "credit": "Map: official Leonida map by Rockstar Games. Spots: community guides (game-checklists.com). Positions are approximate.",
+ "types": [
+  {
+   "id": "card",
+   "name": "Flamingos cards",
+   "icon": "style",
+   "color": "FF4F9A"
+  },
+  {
+   "id": "watch",
+   "name": "Luxury watches",
+   "icon": "watch",
+   "color": "FFD36E"
+  },
+  {
+   "id": "flamingo",
+   "name": "Cocaine flamingos",
+   "icon": "flamingo",
+   "color": "FF8FC1"
+  },
+  {
+   "id": "meditation",
+   "name": "Meditation",
+   "icon": "self_improvement",
+   "color": "B79CFF"
+  },
+  {
+   "id": "fishing",
+   "name": "Fishing",
+   "icon": "phishing",
+   "color": "3FD8B5"
+  },
+  {
+   "id": "range",
+   "name": "Shooting ranges",
+   "icon": "gps_fixed",
+   "color": "FF6B5B"
+  },
+  {
+   "id": "race",
+   "name": "Race tracks",
+   "icon": "flag",
+   "color": "FFAE6B"
+  }
+ ],
+ "goals": [
+  {
+   "id": "cards",
+   "label": "Vice City Flamingos cards",
+   "type": "card",
+   "auto": true,
+   "steps": [
+    [
+     24,
+     "o56"
+    ]
+   ]
+  },
+  {
+   "id": "watches",
+   "label": "Luxury watches",
+   "type": "watch",
+   "auto": true,
+   "steps": [
+    [
+     10,
+     "o43"
+    ],
+    [
+     20,
+     "o44"
+    ]
+   ],
+   "hint": "Only some of the 34 watches have known spots yet. Count others with +."
+  },
+  {
+   "id": "flamingos",
+   "label": "Cocaine flamingos destroyed",
+   "type": "flamingo",
+   "auto": true,
+   "steps": [
+    [
+     50,
+     "o30"
+    ]
+   ],
+   "hint": "Only flamingos with a black-and-white beak count."
+  },
+  {
+   "id": "meditations",
+   "label": "Meditations",
+   "type": "meditation",
+   "steps": [
+    [
+     50,
+     "o57"
+    ]
+   ]
+  },
+  {
+   "id": "fish",
+   "label": "Fish caught",
+   "type": "fishing",
+   "steps": [
+    [
+     100,
+     "o58"
+    ]
+   ]
+  },
+  {
+   "id": "bronze",
+   "label": "Shooting medals, bronze or better",
+   "type": "range",
+   "steps": [
+    [
+     25,
+     "o11"
+    ]
+   ]
+  },
+  {
+   "id": "silver",
+   "label": "Shooting medals, silver or better",
+   "type": "range",
+   "steps": [
+    [
+     25,
+     "o12"
+    ]
+   ]
+  },
+  {
+   "id": "gold",
+   "label": "Shooting medals, gold",
+   "type": "range",
+   "steps": [
+    [
+     25,
+     "o13"
+    ]
+   ]
+  },
+  {
+   "id": "races",
+   "label": "Race wins",
+   "type": "race",
+   "steps": [
+    [
+     10,
+     "o9"
+    ]
+   ]
+  },
+  {
+   "id": "workouts",
+   "label": "Workouts",
+   "steps": [
+    [
+     100,
+     "o8"
+    ]
+   ]
+  },
+  {
+   "id": "stunts",
+   "label": "Stunt jumps",
+   "steps": [
+    [
+     50,
+     "o10"
+    ]
+   ]
+  }
+ ],
+ "markers": [
+  {
+   "id": "c1",
+   "type": "card",
+   "name": "Angel Cienfuegos (Light Blue)",
+   "place": "Buckskin Swamp",
+   "note": "Xero gas station break room, on top of the microwave.",
+   "x": 0.4791,
+   "y": 0.4723
+  },
+  {
+   "id": "c2",
+   "type": "card",
+   "name": "Angel Cienfuegos (Pink)",
+   "place": "Abismo Key",
+   "note": "Restroom deck on the southern beachfront, on a fence post at the back.",
+   "x": 0.4481,
+   "y": 0.9223
+  },
+  {
+   "id": "c3",
+   "type": "card",
+   "name": "Bill Norton",
+   "place": "Southside",
+   "note": "E-Z Kwik, second-floor balcony, on the ledge of the arched opening.",
+   "x": 0.6301,
+   "y": 0.6538
+  },
+  {
+   "id": "c4",
+   "type": "card",
+   "name": "Elias Delgado (Light Blue)",
+   "place": "Emerald Springs",
+   "note": "End of the bridge over the Emerald River, on the railing of a small hut.",
+   "x": 0.4862,
+   "y": 0.4178
+  },
+  {
+   "id": "c5",
+   "type": "card",
+   "name": "Elias Delgado (Pink)",
+   "place": "Ocean Beach",
+   "note": "Yellow condo on Spirea Ln, on the ground by a couch under the side awning.",
+   "x": 0.8741,
+   "y": 0.5234
+  },
+  {
+   "id": "c6",
+   "type": "card",
+   "name": "Harold Toye (Light Blue)",
+   "place": "Peacock Bay",
+   "note": "Behind Open Door Immigration Services, under a folding chair.",
+   "x": 0.6689,
+   "y": 0.6425
+  },
+  {
+   "id": "c7",
+   "type": "card",
+   "name": "Harold Toye (Silver)",
+   "place": "Grayson",
+   "note": "Wooden house near SR-45, under a flag next to a rocking chair.",
+   "x": 0.375,
+   "y": 0.2105
+  },
+  {
+   "id": "c8",
+   "type": "card",
+   "name": "Jude Flores",
+   "place": "Key Lento",
+   "note": "Bugners Getaways, first-floor patio outside apartment 13.",
+   "x": 0.5714,
+   "y": 0.8413
+  },
+  {
+   "id": "c9",
+   "type": "card",
+   "name": "Julian Cruz (Bronze)",
+   "place": "Port Gellhorn",
+   "note": "Red-and-white mobile home near Gellhorn Ave, top shelf of the bookcase.",
+   "x": 0.2994,
+   "y": 0.3732
+  },
+  {
+   "id": "c10",
+   "type": "card",
+   "name": "Julian Cruz (Gold)",
+   "place": "Little Cuba",
+   "note": "Back office on the north side of the Spire Theater, corner of the corkboard.",
+   "x": 0.6674,
+   "y": 0.5338
+  },
+  {
+   "id": "c11",
+   "type": "card",
+   "name": "Julian Cruz (Silver)",
+   "place": "Watson Bay",
+   "note": "Behind a commercial building on Sweetbay Rd, balcony of the top-floor left apartment.",
+   "x": 0.4278,
+   "y": 0.7085
+  },
+  {
+   "id": "c12",
+   "type": "card",
+   "name": "Julian Hall",
+   "place": "Balsero",
+   "note": "RON gas station break room, on top of the microwave.",
+   "x": 0.5862,
+   "y": 0.498
+  },
+  {
+   "id": "c13",
+   "type": "card",
+   "name": "Mateo Caballero (Bronze)",
+   "place": "Frogswater",
+   "note": "Dino Golf Challenge, in the corner of batting cage #2.",
+   "x": 0.4404,
+   "y": 0.3396
+  },
+  {
+   "id": "c14",
+   "type": "card",
+   "name": "Mateo Caballero (Gold)",
+   "place": "Watson Bay",
+   "note": "Top of the water tower, inside the big bird nest.",
+   "x": 0.4169,
+   "y": 0.7157
+  },
+  {
+   "id": "c15",
+   "type": "card",
+   "name": "Mateo Caballero (Silver)",
+   "place": "La Perle",
+   "note": "Green-and-white house north of Zenon's Pawn Shop, on the bedroom windowsill.",
+   "x": 0.6689,
+   "y": 0.4635
+  },
+  {
+   "id": "c16",
+   "type": "card",
+   "name": "Thunder Lee",
+   "place": "Belville",
+   "note": "Baseball field at Grace Ave and Harmony Dr, edge of the dugout bench.",
+   "x": 0.6626,
+   "y": 0.3933
+  },
+  {
+   "id": "c17",
+   "type": "card",
+   "name": "Ulysses Whitlock (Bronze)",
+   "place": "Capri",
+   "note": "Storage room on Beacon Cir between Nola and Oscar's Seafood, side of the corkboard.",
+   "x": 0.2794,
+   "y": 0.5285
+  },
+  {
+   "id": "c18",
+   "type": "card",
+   "name": "Ulysses Whitlock (Gold)",
+   "place": "Ambrosia",
+   "note": "Fenced compound near the Crystal Baseball Field, at the very top of the radio tower.",
+   "x": 0.5504,
+   "y": 0.3714
+  },
+  {
+   "id": "c19",
+   "type": "card",
+   "name": "Ulysses Whitlock (Silver)",
+   "place": "Tequesta",
+   "note": "Penny Haus rooftop, on the ledge under a chair.",
+   "x": 0.6608,
+   "y": 0.5974
+  },
+  {
+   "id": "c20",
+   "type": "card",
+   "name": "Sammy Wordsworth",
+   "place": "Kelly County",
+   "note": "Garage behind Sarena's Bargain Store.",
+   "x": 0.4205,
+   "y": 0.3933
+  },
+  {
+   "id": "c21",
+   "type": "card",
+   "name": "Charlie Spears",
+   "place": "Gellhorn International Raceway",
+   "note": "Locked box in the restricted building by the helipad.",
+   "x": 0.2927,
+   "y": 0.4339
+  },
+  {
+   "id": "c22",
+   "type": "card",
+   "name": "Elias Delgado (Silver)",
+   "place": "Watson Bay",
+   "note": "Garage across the river, next to Soaring Phoenix.",
+   "x": 0.4293,
+   "y": 0.6963
+  },
+  {
+   "id": "c23",
+   "type": "card",
+   "name": "Angel Cienfuegos (Silver)",
+   "place": "Belville",
+   "note": "Garage just below the O-shaped lake.",
+   "x": 0.6517,
+   "y": 0.4005
+  },
+  {
+   "id": "c24",
+   "type": "card",
+   "name": "Harold Toye (Pink)",
+   "place": "Waning Sands",
+   "note": "Garage full of pink items in the southeast of town.",
+   "x": 0.7668,
+   "y": 0.3327
+  },
+  {
+   "id": "w1",
+   "type": "watch",
+   "name": "Novak Laurent Alcazar",
+   "place": "Key Lento",
+   "note": "Party house on Dolphin Dr. Go in the upstairs door; table by the window in the first bedroom on the left.",
+   "x": 0.5605,
+   "y": 0.8485
+  },
+  {
+   "id": "w2",
+   "type": "watch",
+   "name": "Crowex Octane ‘Orca’",
+   "place": "Port Gellhorn",
+   "note": "Kingpin Bowling, small corner table in the red-walled room beside the lanes. Part of the Chapter 2 mission Hit Kingpin Bowling.",
+   "x": 0.2994,
+   "y": 0.3532
+  },
+  {
+   "id": "w3",
+   "type": "watch",
+   "name": "Crowex Ambassador ‘Breakfast’",
+   "place": "Crosstown",
+   "note": "Safe in the Marbelle Hotel, a block east of the Pawn & Gun. Use the back entrance and climb to the roof; a notepad there has the safe code.",
+   "x": 0.7014,
+   "y": 0.4969
+  },
+  {
+   "id": "w4",
+   "type": "watch",
+   "name": "Crowex Octane ‘Bobby Ambrose’",
+   "place": "Capri",
+   "note": "Mission reward, not a pickup: in the Chapter 3 mission Dubious Provenance (Evelyn Andrews Antiques), agree to hand the statue to Benedict Halifax.",
+   "x": 0.2794,
+   "y": 0.5084
+  },
+  {
+   "id": "w5",
+   "type": "watch",
+   "name": "B&G Ark Royal Ashore",
+   "place": "Balsero",
+   "note": "Saber Shipping Facility near Rockridge. Climb the containers left of the gate, take the yellow lift to the roof and go downstairs; on a table by the stairs.",
+   "x": 0.6139,
+   "y": 0.498
+  },
+  {
+   "id": "w6",
+   "type": "watch",
+   "name": "Novak Laurent Argonaut",
+   "place": "Southside",
+   "note": "Kamar Devon Community Center, just south of the airport. The front is barricaded, so get on the roof from the parked SUV; table by the monitor in the south room.",
+   "x": 0.6301,
+   "y": 0.6337
+  },
+  {
+   "id": "w7",
+   "type": "watch",
+   "name": "B&G Ark Royal Quantum",
+   "place": "Watson Bay",
+   "note": "Safehouse in northeast Watson Bay. Go in the second-floor balcony door and turn left; in front of a bank of monitors.",
+   "x": 0.4475,
+   "y": 0.6943
+  },
+  {
+   "id": "w8",
+   "type": "watch",
+   "name": "Crowex Ambassador",
+   "place": "Little Cuba",
+   "note": "Casa Guardia. Avoid the gate and climb onto the roof from the side lot; on the workbench by a box of white gloves.",
+   "x": 0.6565,
+   "y": 0.541
+  },
+  {
+   "id": "w9",
+   "type": "watch",
+   "name": "Crowex Octane ‘Midas’",
+   "place": "Balsero",
+   "note": "Leonida Carrier Warehouse, on the table in the room behind the safe room.",
+   "x": 0.5862,
+   "y": 0.478
+  },
+  {
+   "id": "f1",
+   "type": "flamingo",
+   "name": "Belpoint docks",
+   "place": "Belpoint",
+   "note": "Docks at the southeast tip of the island.",
+   "x": 0.2041,
+   "y": 0.5637
+  },
+  {
+   "id": "f2",
+   "type": "flamingo",
+   "name": "Belpoint big white house",
+   "place": "Belpoint",
+   "note": "In front of the large white house among the burning flamingo houses.",
+   "x": 0.2041,
+   "y": 0.5437
+  },
+  {
+   "id": "f3",
+   "type": "flamingo",
+   "name": "Belpoint small white house",
+   "place": "Belpoint",
+   "note": "At the corner of the small white house.",
+   "x": 0.1932,
+   "y": 0.5509
+  },
+  {
+   "id": "f4",
+   "type": "flamingo",
+   "name": "Belpoint burning container",
+   "place": "Belpoint",
+   "note": "Inside the burning container on the beach.",
+   "x": 0.1628,
+   "y": 0.5504
+  },
+  {
+   "id": "f5",
+   "type": "flamingo",
+   "name": "Belpoint campfire",
+   "place": "Belpoint",
+   "note": "By the fire next to the burning container.",
+   "x": 0.1519,
+   "y": 0.5576
+  },
+  {
+   "id": "f6",
+   "type": "flamingo",
+   "name": "Belpoint yellow container",
+   "place": "Belpoint",
+   "note": "On the yellow container in the shallows near the burning container.",
+   "x": 0.1351,
+   "y": 0.5504
+  },
+  {
+   "id": "f7",
+   "type": "flamingo",
+   "name": "Watson Bay motel",
+   "place": "Watson Bay",
+   "note": "Southwest corner of the motel on the east edge of town, in the trash.",
+   "x": 0.4555,
+   "y": 0.7085
+  },
+  {
+   "id": "f8",
+   "type": "flamingo",
+   "name": "Key Lento eccentric house",
+   "place": "Key Lento",
+   "note": "Decorated house on Surfside Dr. The right one of two; shoot it from the street.",
+   "x": 0.5729,
+   "y": 0.8291
+  },
+  {
+   "id": "f9",
+   "type": "flamingo",
+   "name": "Capri Halloween house",
+   "place": "Capri",
+   "note": "Halloween house garden in the street grid south of Tortoise Lake.",
+   "x": 0.3045,
+   "y": 0.5399
+  },
+  {
+   "id": "f10",
+   "type": "flamingo",
+   "name": "Capri house by Volcano Coffee",
+   "place": "Capri",
+   "note": "Front garden of the house just west of Volcano Coffee Co.",
+   "x": 0.2686,
+   "y": 0.5357
+  },
+  {
+   "id": "f11",
+   "type": "flamingo",
+   "name": "Capri La Costa",
+   "place": "Capri",
+   "note": "Outside La Costa, two blocks down from Hair By Clair.",
+   "x": 0.2598,
+   "y": 0.5427
+  },
+  {
+   "id": "f12",
+   "type": "flamingo",
+   "name": "Watson Bay north backyard",
+   "place": "Watson Bay",
+   "note": "Behind a house on the west side of north Watson Bay.",
+   "x": 0.4278,
+   "y": 0.6885
+  },
+  {
+   "id": "f13",
+   "type": "flamingo",
+   "name": "Abismo Key southeast coast",
+   "place": "Abismo Key",
+   "note": "Southeast coast, near the bridge to Key Lento.",
+   "x": 0.4758,
+   "y": 0.9022
+  },
+  {
+   "id": "f14",
+   "type": "flamingo",
+   "name": "Key Lento hydrant trees",
+   "place": "Key Lento",
+   "note": "North Key Lento, between two trees next to a fire hydrant.",
+   "x": 0.5714,
+   "y": 0.8213
+  },
+  {
+   "id": "f15",
+   "type": "flamingo",
+   "name": "Key Lento by Rusty Anchor",
+   "place": "Key Lento",
+   "note": "Littered grass a short walk east of the Rusty Anchor bar.",
+   "x": 0.5831,
+   "y": 0.8523
+  },
+  {
+   "id": "f16",
+   "type": "flamingo",
+   "name": "Key Lento Surfside Dr",
+   "place": "Key Lento",
+   "note": "By a white house corner just south of Key Lento Kahuna.",
+   "x": 0.5503,
+   "y": 0.8386
+  },
+  {
+   "id": "f17",
+   "type": "flamingo",
+   "name": "Key Lento Sunset Dr lawn",
+   "place": "Key Lento",
+   "note": "Among plain lawn flamingos on a fence; only the real one reacts when shot.",
+   "x": 0.5714,
+   "y": 0.8613
+  },
+  {
+   "id": "f18",
+   "type": "flamingo",
+   "name": "Key Lento Wonder Whale rocks",
+   "place": "Key Lento",
+   "note": "In the rocks just north of The Wonder Whale sculpture.",
+   "x": 0.5605,
+   "y": 0.8686
+  },
+  {
+   "id": "f19",
+   "type": "flamingo",
+   "name": "La Perle courtyard",
+   "place": "La Perle",
+   "note": "Ground-level courtyard in the middle of the C-shaped building.",
+   "x": 0.658,
+   "y": 0.4708
+  },
+  {
+   "id": "f20",
+   "type": "flamingo",
+   "name": "Riquezas Keys building",
+   "place": "Riquezas Keys",
+   "note": "Inside a building on the large southwest island.",
+   "x": 0.1745,
+   "y": 0.8518
+  },
+  {
+   "id": "f21",
+   "type": "flamingo",
+   "name": "Cottonmouth Lake sandbar",
+   "place": "Grassrivers",
+   "note": "Island just west of the one with the biggest sandbar, south of the lake.",
+   "x": 0.5142,
+   "y": 0.7945
+  },
+  {
+   "id": "f22",
+   "type": "flamingo",
+   "name": "Featherstone north point",
+   "place": "Featherstone Islands",
+   "note": "Northernmost point of the northern island. Needs a boat or helicopter.",
+   "x": 0.3547,
+   "y": 0.1061
+  },
+  {
+   "id": "f23",
+   "type": "flamingo",
+   "name": "Featherstone southeast coast",
+   "place": "Featherstone Islands",
+   "note": "Southeast coast of the northern island.",
+   "x": 0.3824,
+   "y": 0.1261
+  },
+  {
+   "id": "f24",
+   "type": "flamingo",
+   "name": "Featherstone south coast",
+   "place": "Featherstone Islands",
+   "note": "South coast of the northern island.",
+   "x": 0.3547,
+   "y": 0.1461
+  },
+  {
+   "id": "f25",
+   "type": "flamingo",
+   "name": "Meerwunder wreck beach (1/3)",
+   "place": "Featherstone Islands",
+   "note": "Beach by the huge shipwreck on the southeast island.",
+   "x": 0.3953,
+   "y": 0.1582
+  },
+  {
+   "id": "f26",
+   "type": "flamingo",
+   "name": "Meerwunder wreck beach (2/3)",
+   "place": "Featherstone Islands",
+   "note": "Same beach as the other two.",
+   "x": 0.3845,
+   "y": 0.1654
+  },
+  {
+   "id": "f27",
+   "type": "flamingo",
+   "name": "Meerwunder wreck beach (3/3)",
+   "place": "Featherstone Islands",
+   "note": "Same beach as the other two.",
+   "x": 0.3968,
+   "y": 0.1459
+  },
+  {
+   "id": "f28",
+   "type": "flamingo",
+   "name": "Port Gellhorn garbage heap",
+   "place": "Port Gellhorn",
+   "note": "Small island just west of town, under a fridge at the top of the rubbish heap.",
+   "x": 0.2717,
+   "y": 0.3532
+  },
+  {
+   "id": "m1",
+   "type": "meditation",
+   "name": "Jason's house balcony",
+   "place": "Key Lento",
+   "note": "Training balcony at Jason's house. Chapter 1 only, so it can be missed.",
+   "x": 0.5991,
+   "y": 0.8413
+  },
+  {
+   "id": "m2",
+   "type": "meditation",
+   "name": "Belpoint sandbar",
+   "place": "Belpoint",
+   "note": "Northernmost sandbar off Belpoint, marked by a stone pattern.",
+   "x": 0.151,
+   "y": 0.49
+  },
+  {
+   "id": "m3",
+   "type": "meditation",
+   "name": "Buckskin Swamp dock",
+   "place": "Buckskin Swamp",
+   "note": "Wooden dock by a lookout tower deep in the swamp.",
+   "x": 0.4791,
+   "y": 0.4924
+  },
+  {
+   "id": "m4",
+   "type": "meditation",
+   "name": "Camp Moonflower",
+   "place": "Emerald Springs",
+   "note": "On the Emerald River bank at Camp Moonflower.",
+   "x": 0.4308,
+   "y": 0.4178
+  },
+  {
+   "id": "m5",
+   "type": "meditation",
+   "name": "Manifest Canyon rail crossing",
+   "place": "Manifest Canyon",
+   "note": "Where the railway crosses the highway.",
+   "x": 0.385,
+   "y": 0.2893
+  },
+  {
+   "id": "m6",
+   "type": "meditation",
+   "name": "Moreau water wheel",
+   "place": "Moreau",
+   "note": "Across from the paper mill ruins, south of MacAlister Gold Mine.",
+   "x": 0.5153,
+   "y": 0.1563
+  },
+  {
+   "id": "m7",
+   "type": "meditation",
+   "name": "Mine overlook",
+   "place": "Mount Kalaga National Park",
+   "note": "Jutting cliff north of Kalaga Reservoir, under a tower that overlooks a mine.",
+   "x": 0.5153,
+   "y": 0.1988
+  },
+  {
+   "id": "m8",
+   "type": "meditation",
+   "name": "Tallaloko waterfall",
+   "place": "Tallaloko",
+   "note": "Above a waterfall on an east-flowing river.",
+   "x": 0.6215,
+   "y": 0.1616
+  },
+  {
+   "id": "m9",
+   "type": "meditation",
+   "name": "Waning Sands outcrop",
+   "place": "Waning Sands",
+   "note": "Rocky outcrop on the beach east of town.",
+   "x": 0.7748,
+   "y": 0.3185
+  },
+  {
+   "id": "m10",
+   "type": "meditation",
+   "name": "Mount Kalaga summit",
+   "place": "Mount Kalaga National Park",
+   "note": "Stone circle at the summit. Appears only after all the others are done.",
+   "x": 0.5153,
+   "y": 0.2188
+  },
+  {
+   "id": "r1",
+   "type": "range",
+   "name": "Griffin Shooting Range",
+   "place": "Balsero",
+   "note": "Outdoor range in northwest Vice City with 6 courses.",
+   "x": 0.5585,
+   "y": 0.498
+  },
+  {
+   "id": "r2",
+   "type": "range",
+   "name": "Rodgers Ranch & Shooting Range",
+   "place": "Port Gellhorn",
+   "note": "Themed range with 6 courses, including Zombie, Saloon and Alien.",
+   "x": 0.319,
+   "y": 0.339
+  },
+  {
+   "id": "v1",
+   "type": "race",
+   "name": "Gellhorn International Raceway",
+   "place": "Kelly County",
+   "note": "Race track south of Port Gellhorn. Wins here count toward Repair Vehicle.",
+   "x": 0.2818,
+   "y": 0.4411
+  },
+  {
+   "id": "v2",
+   "type": "race",
+   "name": "Thrillbilly Mud Club",
+   "place": "North Kelly County",
+   "note": "Off-road mud track west of Ambrosia. Wins here count toward Repair Vehicle.",
+   "x": 0.4766,
+   "y": 0.3104
+  },
+  {
+   "id": "v3",
+   "type": "race",
+   "name": "Boone Speedway",
+   "place": "Hamlet",
+   "note": "Oval track in Hamlet. Wins here count toward Repair Vehicle.",
+   "x": 0.5511,
+   "y": 0.7018
+  },
+  {
+   "id": "h1",
+   "type": "fishing",
+   "name": "Tiger Grouper",
+   "place": "Hyde Island",
+   "note": "Fishing hotspot for Tiger Grouper, east of Hyde Island.",
+   "x": 0.6043,
+   "y": 0.1047
+  },
+  {
+   "id": "h2",
+   "type": "fishing",
+   "name": "Black Grouper",
+   "place": "Featherstone Islands",
+   "note": "Fishing hotspot for Black Grouper, northeast of Featherstone Islands.",
+   "x": 0.3947,
+   "y": 0.1335
+  },
+  {
+   "id": "h3",
+   "type": "fishing",
+   "name": "Hogfish",
+   "place": "Millport",
+   "note": "Fishing hotspot for Hogfish, northeast of Millport.",
+   "x": 0.6837,
+   "y": 0.2083
+  },
+  {
+   "id": "h4",
+   "type": "fishing",
+   "name": "Largemouth Bass",
+   "place": "Millport",
+   "note": "Fishing hotspot for Largemouth Bass, northwest of Millport.",
+   "x": 0.6444,
+   "y": 0.2083
+  },
+  {
+   "id": "h5",
+   "type": "fishing",
+   "name": "Stoplight Parrotfish",
+   "place": "Little Hardin Island",
+   "note": "Fishing hotspot for Stoplight Parrotfish, southeast of Little Hardin Island.",
+   "x": 0.8044,
+   "y": 0.256
+  },
+  {
+   "id": "h6",
+   "type": "fishing",
+   "name": "Black Drum",
+   "place": "Draper Island",
+   "note": "Fishing hotspot for Black Drum, southeast of Draper Island.",
+   "x": 0.2559,
+   "y": 0.3089
+  },
+  {
+   "id": "h7",
+   "type": "fishing",
+   "name": "Sea Rock Bass",
+   "place": "Lake Leonida",
+   "note": "Fishing hotspot for Sea Rock Bass, north of Lake Leonida.",
+   "x": 0.6083,
+   "y": 0.2891
+  },
+  {
+   "id": "h8",
+   "type": "fishing",
+   "name": "Channel Catfish",
+   "place": "Lake Leonida",
+   "note": "Fishing hotspot for Channel Catfish, south of Lake Leonida.",
+   "x": 0.6083,
+   "y": 0.3291
+  },
+  {
+   "id": "h9",
+   "type": "fishing",
+   "name": "Yellowfin Tuna",
+   "place": "Sandbars",
+   "note": "Fishing hotspot for Yellowfin Tuna, north of Sandbars.",
+   "x": 0.1288,
+   "y": 0.3823
+  },
+  {
+   "id": "h10",
+   "type": "fishing",
+   "name": "Atlantic Spadefish",
+   "place": "Washington Beach",
+   "note": "Fishing hotspot for Atlantic Spadefish, northeast of Washington Beach.",
+   "x": 0.8971,
+   "y": 0.4287
+  },
+  {
+   "id": "h11",
+   "type": "fishing",
+   "name": "Redfin Pickerel",
+   "place": "Emerald Springs",
+   "note": "Fishing hotspot for Redfin Pickerel, at Emerald Springs.",
+   "x": 0.4585,
+   "y": 0.4178
+  },
+  {
+   "id": "h12",
+   "type": "fishing",
+   "name": "Cobia",
+   "place": "Buckskin Swamp",
+   "note": "Fishing hotspot for Cobia, north of Buckskin Swamp.",
+   "x": 0.4791,
+   "y": 0.4523
+  },
+  {
+   "id": "h13",
+   "type": "fishing",
+   "name": "Mahi-Mahi",
+   "place": "Crude Islands",
+   "note": "Fishing hotspot for Mahi-Mahi, southeast of Crude Islands.",
+   "x": 0.1957,
+   "y": 0.4497
+  },
+  {
+   "id": "h14",
+   "type": "fishing",
+   "name": "Common Snook",
+   "place": "Ocean Beach",
+   "note": "Fishing hotspot for Common Snook, northeast of Ocean Beach.",
+   "x": 0.8938,
+   "y": 0.5092
+  },
+  {
+   "id": "h15",
+   "type": "fishing",
+   "name": "Florida Gar",
+   "place": "Starfish Island",
+   "note": "Fishing hotspot for Florida Gar, northwest of Starfish Island.",
+   "x": 0.7766,
+   "y": 0.5009
+  },
+  {
+   "id": "h16",
+   "type": "fishing",
+   "name": "Salt Fish",
+   "place": "Balsero",
+   "note": "Fishing hotspot for Salt Fish, southwest of Balsero.",
+   "x": 0.5665,
+   "y": 0.5122
+  },
+  {
+   "id": "h17",
+   "type": "fishing",
+   "name": "Candy Fish",
+   "place": "Nehrling River",
+   "note": "Fishing hotspot for Candy Fish, east of Nehrling River.",
+   "x": 0.3972,
+   "y": 0.5557
+  },
+  {
+   "id": "h18",
+   "type": "fishing",
+   "name": "Yellowtail Snapper",
+   "place": "Belpoint",
+   "note": "Fishing hotspot for Yellowtail Snapper, south of Belpoint.",
+   "x": 0.1628,
+   "y": 0.5704
+  },
+  {
+   "id": "h19",
+   "type": "fishing",
+   "name": "Northern Red Snapper",
+   "place": "Bobcat Key",
+   "note": "Fishing hotspot for Northern Red Snapper, northwest of Bobcat Key.",
+   "x": 0.3019,
+   "y": 0.6328
+  },
+  {
+   "id": "h20",
+   "type": "fishing",
+   "name": "Green Moray Eel",
+   "place": "Dalton Island",
+   "note": "Fishing hotspot for Green Moray Eel, southeast of Dalton Island.",
+   "x": 0.8971,
+   "y": 0.6111
+  },
+  {
+   "id": "h21",
+   "type": "fishing",
+   "name": "Red Lionfish",
+   "place": "Gloriana Key",
+   "note": "Fishing hotspot for Red Lionfish, southwest of Gloriana Key.",
+   "x": 0.7865,
+   "y": 0.6429
+  },
+  {
+   "id": "h22",
+   "type": "fishing",
+   "name": "Great Barracuda",
+   "place": "Grassrivers",
+   "note": "Fishing hotspot for Great Barracuda, east of Grassrivers.",
+   "x": 0.4758,
+   "y": 0.6674
+  },
+  {
+   "id": "h23",
+   "type": "fishing",
+   "name": "Atlantic Spanish Mackerel",
+   "place": "Bobcat Key",
+   "note": "Fishing hotspot for Atlantic Spanish Mackerel, south of Bobcat Key.",
+   "x": 0.3234,
+   "y": 0.6805
+  },
+  {
+   "id": "h24",
+   "type": "fishing",
+   "name": "Littlehead Porgy",
+   "place": "Grassrivers",
+   "note": "Fishing hotspot for Littlehead Porgy, south of Grassrivers.",
+   "x": 0.4481,
+   "y": 0.6874
+  },
+  {
+   "id": "h25",
+   "type": "fishing",
+   "name": "Redbreast Sunfish",
+   "place": "Bobcat Key",
+   "note": "Fishing hotspot for Redbreast Sunfish, southwest of Bobcat Key.",
+   "x": 0.3019,
+   "y": 0.6613
+  },
+  {
+   "id": "h26",
+   "type": "fishing",
+   "name": "Bluestriped Grunt",
+   "place": "Riquezas Keys",
+   "note": "Fishing hotspot for Bluestriped Grunt, north of Riquezas Keys.",
+   "x": 0.1942,
+   "y": 0.8175
+  },
+  {
+   "id": "h27",
+   "type": "fishing",
+   "name": "Atlantic Herring",
+   "place": "Pelican Valley",
+   "note": "Fishing hotspot for Atlantic Herring, southwest of Pelican Valley.",
+   "x": 0.5023,
+   "y": 0.7561
+  },
+  {
+   "id": "h28",
+   "type": "fishing",
+   "name": "Lake Chubsucker",
+   "place": "Shoeless Keys",
+   "note": "Fishing hotspot for Lake Chubsucker, southeast of Shoeless Keys.",
+   "x": 0.6291,
+   "y": 0.7794
+  },
+  {
+   "id": "h29",
+   "type": "fishing",
+   "name": "Striped Bass",
+   "place": "Maroon Key",
+   "note": "Fishing hotspot for Striped Bass, northeast of Maroon Key.",
+   "x": 0.4659,
+   "y": 0.8581
+  },
+  {
+   "id": "h30",
+   "type": "fishing",
+   "name": "Greater Amberjack",
+   "place": "Key Lento",
+   "note": "Fishing hotspot for Greater Amberjack, southeast of Key Lento.",
+   "x": 0.5911,
+   "y": 0.8555
+  },
+  {
+   "id": "h31",
+   "type": "fishing",
+   "name": "Spotted Moray Eel",
+   "place": "Key Lento",
+   "note": "Fishing hotspot for Spotted Moray Eel, south of Key Lento.",
+   "x": 0.5729,
+   "y": 0.8491
+  },
+  {
+   "id": "h32",
+   "type": "fishing",
+   "name": "Permit",
+   "place": "Riquezas Keys",
+   "note": "Fishing hotspot for Permit, southwest of Riquezas Keys.",
+   "x": 0.1636,
+   "y": 0.859
+  },
+  {
+   "id": "h33",
+   "type": "fishing",
+   "name": "American Eel",
+   "place": "Abismo Key",
+   "note": "Fishing hotspot for American Eel, northwest of Abismo Key.",
+   "x": 0.4285,
+   "y": 0.888
+  },
+  {
+   "id": "h34",
+   "type": "fishing",
+   "name": "Bluegill",
+   "place": "Abismo Key",
+   "note": "Fishing hotspot for Bluegill, east of Abismo Key.",
+   "x": 0.4649,
+   "y": 0.9094
+  },
+  {
+   "id": "h35",
+   "type": "fishing",
+   "name": "Atlantic Tarpon",
+   "place": "Abismo Key",
+   "note": "Fishing hotspot for Atlantic Tarpon, east of Abismo Key.",
+   "x": 0.4773,
+   "y": 0.89
+  }
+ ]
+}
