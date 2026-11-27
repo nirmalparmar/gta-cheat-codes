@@ -1,7 +1,7 @@
 {
- "version": 1,
- "updated": "2026-11-26",
- "credit": "Map: official Leonida map by Rockstar Games, HD upscale by Leonida Verse. Spots: community guides (game-checklists.com). Positions are approximate.",
+ "version": 2,
+ "updated": "2026-11-27",
+ "credit": "Spots: community guides (game-checklists.com). Building positions adapted from GTA VI Landmarks Data (CC BY 4.0), https://map.gtadb.org. Some positions are approximate.",
  "types": [
   {
    "id": "card",
@@ -183,8 +183,8 @@
    "name": "Angel Cienfuegos (Light Blue)",
    "place": "Buckskin Swamp",
    "note": "Xero gas station break room, on top of the microwave.",
-   "x": 0.4788,
-   "y": 0.4712,
+   "x": 0.4814,
+   "y": 0.4759,
    "media": []
   },
   {
@@ -193,8 +193,8 @@
    "name": "Angel Cienfuegos (Pink)",
    "place": "Abismo Key",
    "note": "Restroom deck on the southern beachfront, on a fence post at the back.",
-   "x": 0.4467,
-   "y": 0.9326,
+   "x": 0.4259,
+   "y": 0.9127,
    "media": []
   },
   {
@@ -213,8 +213,8 @@
    "name": "Elias Delgado (Light Blue)",
    "place": "Emerald Springs",
    "note": "End of the bridge over the Emerald River, on the railing of a small hut.",
-   "x": 0.486,
-   "y": 0.4153,
+   "x": 0.4402,
+   "y": 0.4505,
    "media": []
   },
   {
@@ -283,8 +283,8 @@
    "name": "Julian Cruz (Silver)",
    "place": "Watson Bay",
    "note": "Behind a commercial building on Sweetbay Rd, balcony of the top-floor left apartment.",
-   "x": 0.4256,
-   "y": 0.7134,
+   "x": 0.4169,
+   "y": 0.709,
    "media": []
   },
   {
@@ -313,8 +313,8 @@
    "name": "Mateo Caballero (Gold)",
    "place": "Watson Bay",
    "note": "Top of the water tower, inside the big bird nest.",
-   "x": 0.4143,
-   "y": 0.7208,
+   "x": 0.4085,
+   "y": 0.7018,
    "media": []
   },
   {
@@ -343,8 +343,8 @@
    "name": "Ulysses Whitlock (Bronze)",
    "place": "Capri",
    "note": "Storage room on Beacon Cir between Nola and Oscar's Seafood, side of the corkboard.",
-   "x": 0.2719,
-   "y": 0.5288,
+   "x": 0.2688,
+   "y": 0.5275,
    "media": []
   },
   {
@@ -363,8 +363,8 @@
    "name": "Ulysses Whitlock (Silver)",
    "place": "Tequesta",
    "note": "Penny Haus rooftop, on the ledge under a chair.",
-   "x": 0.6669,
-   "y": 0.5995,
+   "x": 0.6991,
+   "y": 0.6025,
    "media": []
   },
   {
@@ -393,8 +393,8 @@
    "name": "Elias Delgado (Silver)",
    "place": "Watson Bay",
    "note": "Garage across the river, next to Soaring Phoenix.",
-   "x": 0.4272,
-   "y": 0.7009,
+   "x": 0.4223,
+   "y": 0.6981,
    "media": []
   },
   {
@@ -403,8 +403,8 @@
    "name": "Angel Cienfuegos (Silver)",
    "place": "Belville",
    "note": "Garage just below the O-shaped lake.",
-   "x": 0.6576,
-   "y": 0.3975,
+   "x": 0.6685,
+   "y": 0.388,
    "media": []
   },
   {
@@ -413,8 +413,8 @@
    "name": "Harold Toye (Pink)",
    "place": "Waning Sands",
    "note": "Garage full of pink items in the southeast of town.",
-   "x": 0.7768,
-   "y": 0.328,
+   "x": 0.7875,
+   "y": 0.3475,
    "media": []
   },
   {
@@ -423,8 +423,8 @@
    "name": "Novak Laurent Alcazar",
    "place": "Key Lento",
    "note": "Party house on Dolphin Dr. Go in the upstairs door; table by the window in the first bedroom on the left.",
-   "x": 0.5631,
-   "y": 0.857,
+   "x": 0.6103,
+   "y": 0.804,
    "media": []
   },
   {
@@ -483,8 +483,8 @@
    "name": "B&G Ark Royal Quantum",
    "place": "Watson Bay",
    "note": "Safehouse in northeast Watson Bay. Go in the second-floor balcony door and turn left; in front of a bank of monitors.",
-   "x": 0.446,
-   "y": 0.6988,
+   "x": 0.4259,
+   "y": 0.6942,
    "media": []
   },
   {
@@ -493,8 +493,8 @@
    "name": "Crowex Ambassador",
    "place": "Little Cuba",
    "note": "Casa Guardia. Avoid the gate and climb onto the roof from the side lot; on the workbench by a box of white gloves.",
-   "x": 0.6625,
-   "y": 0.5416,
+   "x": 0.6658,
+   "y": 0.5414,
    "media": []
   },
   {
@@ -513,8 +513,8 @@
    "name": "Belpoint docks",
    "place": "Belpoint",
    "note": "Docks at the southeast tip of the island.",
-   "x": 0.1939,
-   "y": 0.5649,
+   "x": 0.1994,
+   "y": 0.5667,
    "media": []
   },
   {
@@ -523,8 +523,8 @@
    "name": "Belpoint big white house",
    "place": "Belpoint",
    "note": "In front of the large white house among the burning flamingo houses.",
-   "x": 0.1939,
-   "y": 0.5444,
+   "x": 0.1922,
+   "y": 0.5655,
    "media": []
   },
   {
@@ -533,8 +533,8 @@
    "name": "Belpoint small white house",
    "place": "Belpoint",
    "note": "At the corner of the small white house.",
-   "x": 0.1826,
-   "y": 0.5518,
+   "x": 0.1892,
+   "y": 0.5677,
    "media": []
   },
   {
@@ -543,8 +543,8 @@
    "name": "Belpoint burning container",
    "place": "Belpoint",
    "note": "Inside the burning container on the beach.",
-   "x": 0.1511,
-   "y": 0.5512,
+   "x": 0.1466,
+   "y": 0.5491,
    "media": []
   },
   {
@@ -553,8 +553,8 @@
    "name": "Belpoint campfire",
    "place": "Belpoint",
    "note": "By the fire next to the burning container.",
-   "x": 0.1398,
-   "y": 0.5586,
+   "x": 0.1487,
+   "y": 0.5519,
    "media": []
   },
   {
@@ -563,8 +563,8 @@
    "name": "Belpoint yellow container",
    "place": "Belpoint",
    "note": "On the yellow container in the shallows near the burning container.",
-   "x": 0.1224,
-   "y": 0.5512,
+   "x": 0.1433,
+   "y": 0.5507,
    "media": []
   },
   {
@@ -573,8 +573,8 @@
    "name": "Watson Bay motel",
    "place": "Watson Bay",
    "note": "Southwest corner of the motel on the east edge of town, in the trash.",
-   "x": 0.4543,
-   "y": 0.7134,
+   "x": 0.4327,
+   "y": 0.7077,
    "media": []
   },
   {
@@ -593,8 +593,8 @@
    "name": "Capri Halloween house",
    "place": "Capri",
    "note": "Halloween house garden in the street grid south of Tortoise Lake.",
-   "x": 0.2979,
-   "y": 0.5405,
+   "x": 0.288,
+   "y": 0.5363,
    "media": []
   },
   {
@@ -613,8 +613,8 @@
    "name": "Capri La Costa",
    "place": "Capri",
    "note": "Outside La Costa, two blocks down from Hair By Clair.",
-   "x": 0.2515,
-   "y": 0.5434,
+   "x": 0.2533,
+   "y": 0.5376,
    "media": []
   },
   {
@@ -623,8 +623,8 @@
    "name": "Watson Bay north backyard",
    "place": "Watson Bay",
    "note": "Behind a house on the west side of north Watson Bay.",
-   "x": 0.4256,
-   "y": 0.6929,
+   "x": 0.4062,
+   "y": 0.6846,
    "media": []
   },
   {
@@ -633,8 +633,8 @@
    "name": "Abismo Key southeast coast",
    "place": "Abismo Key",
    "note": "Southeast coast, near the bridge to Key Lento.",
-   "x": 0.4753,
-   "y": 0.9121,
+   "x": 0.4724,
+   "y": 0.9099,
    "media": []
   },
   {
@@ -643,8 +643,8 @@
    "name": "Key Lento hydrant trees",
    "place": "Key Lento",
    "note": "North Key Lento, between two trees next to a fire hydrant.",
-   "x": 0.5744,
-   "y": 0.829,
+   "x": 0.578,
+   "y": 0.8265,
    "media": []
   },
   {
@@ -653,8 +653,8 @@
    "name": "Key Lento by Rusty Anchor",
    "place": "Key Lento",
    "note": "Littered grass a short walk east of the Rusty Anchor bar.",
-   "x": 0.5865,
-   "y": 0.8609,
+   "x": 0.5986,
+   "y": 0.8033,
    "media": []
   },
   {
@@ -663,8 +663,8 @@
    "name": "Key Lento Surfside Dr",
    "place": "Key Lento",
    "note": "By a white house corner just south of Key Lento Kahuna.",
-   "x": 0.5525,
-   "y": 0.8468,
+   "x": 0.5575,
+   "y": 0.847,
    "media": []
   },
   {
@@ -673,8 +673,8 @@
    "name": "Key Lento Sunset Dr lawn",
    "place": "Key Lento",
    "note": "Among plain lawn flamingos on a fence; only the real one reacts when shot.",
-   "x": 0.5744,
-   "y": 0.8701,
+   "x": 0.5601,
+   "y": 0.865,
    "media": []
   },
   {
@@ -683,8 +683,8 @@
    "name": "Key Lento Wonder Whale rocks",
    "place": "Key Lento",
    "note": "In the rocks just north of The Wonder Whale sculpture.",
-   "x": 0.5631,
-   "y": 0.8775,
+   "x": 0.5469,
+   "y": 0.8592,
    "media": []
   },
   {
@@ -693,8 +693,8 @@
    "name": "La Perle courtyard",
    "place": "La Perle",
    "note": "Ground-level courtyard in the middle of the C-shaped building.",
-   "x": 0.6641,
-   "y": 0.4696,
+   "x": 0.6708,
+   "y": 0.4654,
    "media": []
   },
   {
@@ -703,8 +703,8 @@
    "name": "Riquezas Keys building",
    "place": "Riquezas Keys",
    "note": "Inside a building on the large southwest island.",
-   "x": 0.1632,
-   "y": 0.8603,
+   "x": 0.186,
+   "y": 0.8785,
    "media": []
   },
   {
@@ -713,8 +713,8 @@
    "name": "Cottonmouth Lake sandbar",
    "place": "Grassrivers",
    "note": "Island just west of the one with the biggest sandbar, south of the lake.",
-   "x": 0.5151,
-   "y": 0.8016,
+   "x": 0.4644,
+   "y": 0.7841,
    "media": []
   },
   {
@@ -723,8 +723,8 @@
    "name": "Featherstone north point",
    "place": "Featherstone Islands",
    "note": "Northernmost point of the northern island. Needs a boat or helicopter.",
-   "x": 0.3499,
-   "y": 0.0956,
+   "x": 0.4456,
+   "y": 0.0657,
    "media": []
   },
   {
@@ -733,8 +733,8 @@
    "name": "Featherstone southeast coast",
    "place": "Featherstone Islands",
    "note": "Southeast coast of the northern island.",
-   "x": 0.3786,
-   "y": 0.1162,
+   "x": 0.3775,
+   "y": 0.1267,
    "media": []
   },
   {
@@ -743,8 +743,8 @@
    "name": "Featherstone south coast",
    "place": "Featherstone Islands",
    "note": "South coast of the northern island.",
-   "x": 0.3499,
-   "y": 0.1367,
+   "x": 0.3569,
+   "y": 0.1267,
    "media": []
   },
   {
@@ -753,8 +753,8 @@
    "name": "Meerwunder wreck beach (1/3)",
    "place": "Featherstone Islands",
    "note": "Beach by the huge shipwreck on the southeast island.",
-   "x": 0.392,
-   "y": 0.149,
+   "x": 0.3802,
+   "y": 0.1337,
    "media": []
   },
   {
@@ -763,8 +763,8 @@
    "name": "Meerwunder wreck beach (2/3)",
    "place": "Featherstone Islands",
    "note": "Same beach as the other two.",
-   "x": 0.3807,
-   "y": 0.1564,
+   "x": 0.3856,
+   "y": 0.1331,
    "media": []
   },
   {
@@ -773,8 +773,8 @@
    "name": "Meerwunder wreck beach (3/3)",
    "place": "Featherstone Islands",
    "note": "Same beach as the other two.",
-   "x": 0.3935,
-   "y": 0.1365,
+   "x": 0.3775,
+   "y": 0.1344,
    "media": []
   },
   {
@@ -783,8 +783,8 @@
    "name": "Port Gellhorn garbage heap",
    "place": "Port Gellhorn",
    "note": "Small island just west of town, under a fridge at the top of the rubbish heap.",
-   "x": 0.2639,
-   "y": 0.349,
+   "x": 0.245,
+   "y": 0.3494,
    "media": []
   },
   {
@@ -793,8 +793,8 @@
    "name": "Jason's house balcony",
    "place": "Key Lento",
    "note": "Training balcony at Jason's house. Chapter 1 only, so it can be missed.",
-   "x": 0.6031,
-   "y": 0.8496,
+   "x": 0.5875,
+   "y": 0.8166,
    "media": []
   },
   {
@@ -803,8 +803,8 @@
    "name": "Belpoint sandbar",
    "place": "Belpoint",
    "note": "Northernmost sandbar off Belpoint, marked by a stone pattern.",
-   "x": 0.1388,
-   "y": 0.4893,
+   "x": 0.1385,
+   "y": 0.489,
    "media": []
   },
   {
@@ -823,8 +823,8 @@
    "name": "Camp Moonflower",
    "place": "Emerald Springs",
    "note": "On the Emerald River bank at Camp Moonflower.",
-   "x": 0.4287,
-   "y": 0.4153,
+   "x": 0.4357,
+   "y": 0.4387,
    "media": []
   },
   {
@@ -833,8 +833,8 @@
    "name": "Manifest Canyon rail crossing",
    "place": "Manifest Canyon",
    "note": "Where the railway crosses the highway.",
-   "x": 0.3813,
-   "y": 0.2836,
+   "x": 0.3933,
+   "y": 0.2824,
    "media": []
   },
   {
@@ -843,8 +843,8 @@
    "name": "Moreau water wheel",
    "place": "Moreau",
    "note": "Across from the paper mill ruins, south of MacAlister Gold Mine.",
-   "x": 0.5163,
-   "y": 0.1471,
+   "x": 0.5046,
+   "y": 0.1665,
    "media": []
   },
   {
@@ -853,8 +853,8 @@
    "name": "Mine overlook",
    "place": "Mount Kalaga National Park",
    "note": "Jutting cliff north of Kalaga Reservoir, under a tower that overlooks a mine.",
-   "x": 0.5163,
-   "y": 0.1907,
+   "x": 0.5458,
+   "y": 0.1922,
    "media": []
   },
   {
@@ -873,8 +873,8 @@
    "name": "Waning Sands outcrop",
    "place": "Waning Sands",
    "note": "Rocky outcrop on the beach east of town.",
-   "x": 0.7851,
-   "y": 0.3134,
+   "x": 0.7839,
+   "y": 0.3123,
    "media": []
   },
   {
@@ -883,8 +883,8 @@
    "name": "Mount Kalaga summit",
    "place": "Mount Kalaga National Park",
    "note": "Stone circle at the summit. Appears only after all the others are done.",
-   "x": 0.5163,
-   "y": 0.2112,
+   "x": 0.5122,
+   "y": 0.2204,
    "media": []
   },
   {
@@ -913,8 +913,8 @@
    "name": "Gellhorn International Raceway",
    "place": "Kelly County",
    "note": "Race track south of Port Gellhorn. Wins here count toward Repair Vehicle.",
-   "x": 0.2744,
-   "y": 0.4392,
+   "x": 0.2814,
+   "y": 0.423,
    "media": []
   },
   {
@@ -923,8 +923,8 @@
    "name": "Thrillbilly Mud Club",
    "place": "North Kelly County",
    "note": "Off-road mud track west of Ambrosia. Wins here count toward Repair Vehicle.",
-   "x": 0.4761,
-   "y": 0.3052,
+   "x": 0.4721,
+   "y": 0.3013,
    "media": []
   },
   {
@@ -933,8 +933,8 @@
    "name": "Boone Speedway",
    "place": "Hamlet",
    "note": "Oval track in Hamlet. Wins here count toward Repair Vehicle.",
-   "x": 0.5533,
-   "y": 0.7066,
+   "x": 0.536,
+   "y": 0.7086,
    "media": []
   },
   {
